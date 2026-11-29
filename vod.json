@@ -40,5 +40,15 @@
     "destacado": true,
     "sinopsis": "Las aventuras de Tintin",
     "credito": "Las aventuras de Tintin"
+  },
+  {
+    "nombre": "Mr. Bean - ¡Guerras de coches!",
+    "url": "https://archive.org/download/mrbeanespanol/%C2%A1La%20pel%C3%ADcula%20de%20terror_%20%20_%20Mr%20Bean%20Animado%20_%20Episodios%20Completos%20_%20Viva%20Mr%20Bean%28240P%29.mp4",
+    "categoria": "Películas",
+    "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-83610864-43b9-4ad0-83c0-e337bbee6550.jpg",
+    "tipo": "pelicula",
+    "destacado": false,
+    "sinopsis": "Mr. Bean - ¡Guerras de coches!",
+    "credito": "Mr. Bean - ¡Guerras de coches!"
   }
 ]
