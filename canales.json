@@ -18,6 +18,12 @@
     "categoria": "TV",
     "logo": "",
     "tvg-id": "deportes.demo"
+  },
+{
+    "nombre": "33 GEO",
+    "categoria": "Cataluña",
+    "logo": "https://graph.facebook.com/Canal33/picture?width=200&height=200",
+    "tvg-id": "C33.TV",
+    "url": "https://directes-tv-es.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8"
   }
-
-  ]
+]
