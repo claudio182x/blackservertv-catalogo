@@ -47,8 +47,9 @@
     "categoria": "Películas",
     "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-83610864-43b9-4ad0-83c0-e337bbee6550.jpg",
     "tipo": "pelicula",
-    "destacado": false,
+    "destacado": true,
     "sinopsis": "Mr. Bean - ¡Guerras de coches!",
-    "credito": "Mr. Bean - ¡Guerras de coches!"
+    "credito": "Mr. Bean - ¡Guerras de coches!",
+    "fondo": ""
   }
 ]
