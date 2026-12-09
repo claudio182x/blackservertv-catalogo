@@ -37,7 +37,7 @@
     "categoria": "Animacion",
     "logo": "https://telechancho.github.io/telechancho-iptv/covers/episodes/E1_COVER.jpg",
     "tipo": "pelicula",
-    "destacado": true,
+    "destacado": false,
     "sinopsis": "Las aventuras de Tintin",
     "credito": "Las aventuras de Tintin"
   },
