@@ -1,4 +1,7 @@
 {
-  "versionCode": 201,
-  "versionName": "2.0.1"
+  "versionCode": 250,
+  "versionName": "2.5.0",
+  "url": "https://github.com/claudio182x/blackservertv-catalogo/releases/download/prod-v2.5.0/BlackServerTV-TV-NEO-v2.5.0.apk",
+  "novedades": "Mejoras visuales y de rendimiento",
+  "sha256": "20dd01b615612082892b113c636c6c757c709ea65fffc411214319aab27b6810"
 }
