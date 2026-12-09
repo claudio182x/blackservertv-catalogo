@@ -47,7 +47,7 @@
     "categoria": "Películas",
     "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-83610864-43b9-4ad0-83c0-e337bbee6550.jpg",
     "tipo": "pelicula",
-    "destacado": true,
+    "destacado": false,
     "sinopsis": "Mr. Bean - ¡Guerras de coches!",
     "credito": "Mr. Bean - ¡Guerras de coches!",
     "fondo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-83610864-43b9-4ad0-83c0-e337bbee6550.jpg"
@@ -58,8 +58,8 @@
     "categoria": "Cine",
     "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-8221ec3c-8376-4c05-a9c4-78e70b697a6d.webp",
     "tipo": "pelicula",
-    "destacado": false,
-    "sinopsis": "Titulo：La Odisea (2026)Original：The OdysseyDuracion：2h 53mEstreno：2026-07-15Última actualización：2026-11-08 00:53:08",
+    "destacado": true,
+    "sinopsis": "Titulo：La Odisea (2026)Original：The OdysseyDuracion：2h 53m",
     "credito": "",
     "fondo": ""
   }
