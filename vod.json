@@ -58,9 +58,20 @@
     "categoria": "Cine",
     "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-8221ec3c-8376-4c05-a9c4-78e70b697a6d.webp",
     "tipo": "pelicula",
-    "destacado": true,
+    "destacado": false,
     "sinopsis": "Titulo：La Odisea (2026)Original：The OdysseyDuracion：2h 53m",
     "credito": "",
     "fondo": ""
+  },
+  {
+    "nombre": "Bohemian Rhapsody",
+    "url": "https://drive.google.com/file/d/1x82ZQdS7Nxw_-Cmdtr_jV_uBIxB4lyln/view",
+    "categoria": "Peliculas",
+    "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-46ab06eb-6967-4a9b-8758-69002a5a6da0.webp",
+    "tipo": "pelicula",
+    "destacado": true,
+    "sinopsis": "La historia de la legendaria banda de rock Queen y su cantante principal, Freddie Mercury, y los eventos que llevaron a su famoso concierto en Live Aid en 1985.",
+    "credito": "Estrellas\nRami MalekLucy BoyntonGwilym Lee",
+    "fondo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-46ab06eb-6967-4a9b-8758-69002a5a6da0.webp"
   }
 ]
