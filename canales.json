@@ -25,26 +25,5 @@
     "logo": "",
     "tvg-id": "ZAZ.mx@SD",
     "url": "https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8"
-  },
-  {
-    "nombre": "Street Fighter",
-    "url": "https://3242598977.tapecontent.net/radosgw/ayaOL1oJ33hxLV9/8181HLh21SsXxpfg3TgsTxfR18m1BNPZQPdSbqVktvfPLRjsUQgjvyMlXEkRUpiN2lRYSF98DGljzVY3jv-Hn2PbMQRgxgco-5vAnKTJG3d4lANWob_LsVGhOxfOlY5eb6wCBsLBh-lTK3aV70gNbrBHBz4e6ykfVgW4bz4Ae7qatNpM4qZDg3aFuIQQv0fj2T1WsZ_SMhAy61UuJB1jFne9EWqVTthtZBqxMI81oF0mEuLiwpjGYvMhkeIX4RICv4t6nhgjwqFtu-u1QayZgEwExzOx0AQ2uXQf-g/Street+Fighter.mkv.mp4",
-    "categoria": "Cine",
-    "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/logos/admin-f5d8de19-fc09-436a-bfed-33d21d04d00c.jpg",
-    "tvg-id": "Cine.2026"
-  },
-  {
-    "nombre": "Quasimodo, el alma de París (2026)",
-    "url": "https://2448398986.tapecontent.net/radosgw/g22ojw4d88Fq8mV/9xxp2skTZu2CpbQbyNm0I8GF__PaLuxWz6NbiJvKRbI79VTEJEG4tgL8IOAXRA5MhtoUm-mEoxASg8TAe79ZNDQVkxIm_GGD-uggv1nMQQMOYJIuhNAa4_2Sjy3r-r41jvs5PE8TLZqsWieRfPMw7ToSPMesGIcy9XntGwdmGnTqNZA2Jl-d-ZxrS_ZU3lbitXXHYJXSGZ0A-Y4Wuz1Ib427TXITwOAlIG36pCwPNYqOtrQb0PntPHMaSbHgh6iNO-w6_i2Pu7Tk0cg0/305467.mp4",
-    "categoria": "Cine",
-    "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/logos/admin-5373c142-487e-4dba-b340-64eeb493839b.jpg",
-    "tvg-id": "Quasimodo, el alma de París (2026)"
-  },
-  {
-    "nombre": "La Odisea",
-    "url": "https://908345053.tapecontent.net/radosgw/Yy9dP4BeQyie13/DR8X6FdEhjyNpdKp4gqMkaDzLh83stzvxVxmRYcjwJliX8pWSHFF7_Qv3MCmUSDSpHzZY9fJZ5bIZzgrGE-673RKuwM5FwaDcUVEqj2KajUBfwNAmObeoS1CRTiNgU5HLQp455-BV3GO8cWsyh-DTnixD0QsXsWH4CVHsNbbSVF1nOBa7SZHr3K-WL8VBr-8SbjGjBqs3ca08Vm8YyTGqgk8Bo7HpC6z4db9H-h0fc1BpO44_pYF-mUFGCK_vd8APNn_tup3-JUT3z5H/568120.mp4",
-    "categoria": "Cine",
-    "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/logos/admin-84f5d491-9fa0-49d5-99a1-623b2b546e37.webp",
-    "tvg-id": "La Odisea"
   }
 ]
