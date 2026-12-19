@@ -91,7 +91,7 @@
     "categoria": "cine",
     "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-85c76be2-fb30-4ebe-a51f-cd8fb6832145.jpg",
     "tipo": "pelicula",
-    "destacado": true,
+    "destacado": false,
     "sinopsis": "En el corazón de la bestia (2026)",
     "credito": "En el corazón de la bestia (2026)",
     "fondo": ""
@@ -128,5 +128,16 @@
     "sinopsis": "",
     "credito": "",
     "fondo": ""
+  },
+  {
+    "nombre": "Resident Evil: Noche cero (2026)",
+    "url": "https://908483818.tapecontent.net/radosgw/WQ2mxBdG8dSbvaJ/cf_j-LeoQUBqlXtJSMwpyLtXcBFLfYA_JB8hcnQkKk9gb6CQMoJwXU_-0bQsX-HdSUcfUDvkamrqfl3YRKGN9hqi10SbhYYmUnzjkJOaKz7yQ0UHD_O5d3uG3wKcarz3G3XeDZCyTdWTTW9ADJ2I7HKGjf5nNj91usgqCKK_2A9irh24bP32EMVkPoEG5q9UkeDe_P9A4Cr1gmWTRIQvrpDI_a985edv09eZxbPbK-9nNPWzuum8s_aCuoGQU__s855bVRQVBLicrEDU/res.mkv.mp4?stream=1",
+    "categoria": "Cine",
+    "logo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-b3adcde8-b429-4ff6-b5e8-57e683800d6c.jpg",
+    "tipo": "pelicula",
+    "destacado": true,
+    "sinopsis": "",
+    "credito": "",
+    "fondo": "https://raw.githubusercontent.com/claudio182x/blackservertv-catalogo/main/portadas/admin-b3adcde8-b429-4ff6-b5e8-57e683800d6c.jpg"
   }
 ]
