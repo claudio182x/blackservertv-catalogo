@@ -25,5 +25,68 @@
     "logo": "",
     "tvg-id": "ZAZ.mx@SD",
     "url": "https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8"
+  },
+  {
+    "nombre": "TeleFormula",
+    "categoria": "Mexico",
+    "logo": "https://i.imgur.com/jR6taXt.png",
+    "tvg-id": "TeleFormula.mx",
+    "url": "https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8"
+  },
+  {
+    "nombre": "Las Estrellas",
+    "categoria": "Mexico",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/41/Las_Estrellas.svg",
+    "tvg-id": "Lasestrellas.tv",
+    "url": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8"
+  },
+  {
+    "nombre": "ADN Noticias",
+    "categoria": "Mexico",
+    "logo": "https://pbs.twimg.com/profile_images/1968512728059850752/KUWD445m_200x200.jpg",
+    "tvg-id": "ADNNoticias.mx",
+    "url": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8"
+  },
+  {
+    "nombre": "NASA TV Media",
+    "categoria": "USA",
+    "logo": "https://i.imgur.com/rmyfoOI.png",
+    "tvg-id": "NASATVMedia.us",
+    "url": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8"
+  },
+  {
+    "nombre": "Biz TV",
+    "categoria": "USA",
+    "logo": "https://i.imgur.com/cbGvXyF.jpg",
+    "tvg-id": "BizTV.us",
+    "url": "https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8"
+  },
+  {
+    "nombre": "Bloomberg",
+    "categoria": "USA",
+    "logo": "https://i.imgur.com/VnCcH73.png",
+    "tvg-id": "BloombergTelevision.us",
+    "url": "https://bloomberg.com/media-manifest/streams/us.m3u8"
+  },
+  {
+    "nombre": "America TeVe",
+    "categoria": "USA",
+    "logo": "https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg",
+    "tvg-id": "AmericaTeVe.us",
+    "url": "https://live.gideo.video/americateve2/master.m3u8"
+  },
+  {
+    "nombre": "Botflix TV",
+    "categoria": "USA",
+    "logo": "https://i.imgur.com/JBEM8lP.png",
+    "tvg-id": "",
+    "url": "https://hls.botflix.tv/tv/index.m3u8"
+  },
+  {
+    "nombre": "Botflix Radioo",
+    "categoria": "USA",
+    "logo": "https://i.imgur.com/JBEM8lP.png",
+    "tvg-id": "",
+    "url": "https://hls.botflix.tv/radioo/index.m3u8"
   }
 ]
