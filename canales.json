@@ -263,5 +263,355 @@
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
     "tvg-id": "SonyChannel.mx@SD",
     "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8"
+  },
+  {
+    "nombre": "Aliento Vision (720p) [Not 24/7]",
+    "categoria": "Religious",
+    "logo": "https://i.imgur.com/h5EWT2n.png",
+    "tvg-id": "AlientoVision.us@SD",
+    "url": "https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8"
+  },
+  {
+    "nombre": "AMC en Espanol (1080p)",
+    "categoria": "Entertainment",
+    "logo": "https://i.imgur.com/L1h6W5Q.png",
+    "tvg-id": "AMCenEspanol.us@SD",
+    "url": "https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8"
+  },
+  {
+    "nombre": "beIN SPORTS XTRA en Espanol (1080p)",
+    "categoria": "Sports",
+    "logo": "https://i.imgur.com/V562tpO.png",
+    "tvg-id": "beINSPORTSXTRAenEspanol.us@SD",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
+  },
+  {
+    "nombre": "Bob Esponja Pantalones Cuadrados (720p)",
+    "categoria": "Kids",
+    "logo": "https://images.pluto.tv/channels/6254598f5083f800076d8563/colorLogoPNG_1781042617821.png",
+    "tvg-id": "BobEsponjaPantalonesCuadrados.us@LatAm",
+    "url": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8"
+  },
+  {
+    "nombre": "CBN Espanol (1080p)",
+    "categoria": "Religious",
+    "logo": "https://i.imgur.com/G7B4wSM.png",
+    "tvg-id": "CBNEspanol.us@SD",
+    "url": "https://fastly.live.brightcove.com/6383462549112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgzNDYyNTQ5MTEyIn0.g04lznsvgqgIXQt2ZH0H_tWtIeTsMgGjVORsjOJ0T6U/playlist-hls.m3u8"
+  },
+  {
+    "nombre": "Cine Adrenalina",
+    "categoria": "Movies",
+    "logo": "https://i.imgur.com/njCKaMv.png",
+    "tvg-id": "CineAdrenalina.us@SD",
+    "url": "https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8"
+  },
+  {
+    "nombre": "CNN en Espanol (1080p)",
+    "categoria": "News",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png",
+    "tvg-id": "CNNenEspanol.us@SD",
+    "url": "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8"
+  },
+  {
+    "nombre": "Comedy Central en Espanol",
+    "categoria": "Comedy",
+    "logo": "https://i.imgur.com/6xTD3G8.png",
+    "tvg-id": "ComedyCentralenEspanol.us@SD",
+    "url": "https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8"
+  },
+  {
+    "nombre": "CSI: Miami LatAm",
+    "categoria": "Series",
+    "logo": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png",
+    "tvg-id": "CSIMiami.us@LatAm",
+    "url": "https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8"
+  },
+  {
+    "nombre": "CSI: NY en espanol",
+    "categoria": "Entertainment",
+    "logo": "https://images.pluto.tv/channels/632b606e12a67b0007c9e371/colorLogoPNG_1731837281479.png",
+    "tvg-id": "CSINYenespanol.us@SD",
+    "url": "https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8"
+  },
+  {
+    "nombre": "Curro Jimenez",
+    "categoria": "Series",
+    "logo": "https://i.imgur.com/e3biTY5.png",
+    "tvg-id": "CurroJimenez.us@Spain",
+    "url": "https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8"
+  },
+  {
+    "nombre": "Daystar TV Espanol (720p)",
+    "categoria": "Religious",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960px-Daystar_(2008%E2%80%93present)_unmodified_logo.svg.png",
+    "tvg-id": "DaystarTVEspanol.us@SD",
+    "url": "https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8"
+  },
+  {
+    "nombre": "Estrella News (1080p)",
+    "categoria": "News",
+    "logo": "https://i.imgur.com/HRrkhLq.png",
+    "tvg-id": "EstrellaNews.us@SD",
+    "url": "https://estrella-news-oando.amagi.tv/playlist.m3u8"
+  },
+  {
+    "nombre": "Estrella TV (1080p)",
+    "categoria": "Entertainment",
+    "logo": "https://i.imgur.com/IZxjnyp.png",
+    "tvg-id": "EstrellaTV.us@SD",
+    "url": "https://estrellatv-oando.amagi.tv/playlist.m3u8"
+  },
+  {
+    "nombre": "Forensic Files",
+    "categoria": "Documentary",
+    "logo": "https://i.imgur.com/V5vvuLK.png",
+    "tvg-id": "ForensicFiles.us@SD",
+    "url": "https://jmp2.uk/plu-62e92392a3e6270007f562e8.m3u8"
+  },
+  {
+    "nombre": "Investiga",
+    "categoria": "Series",
+    "logo": "https://images.pluto.tv/channels/5cf96b8f4f1ca3f0629f4bf1/colorLogoPNG.png",
+    "tvg-id": "Investiga.us@LatAm",
+    "url": "https://jmp2.uk/plu-5dcde27ffae9520009c0c75a.m3u8"
+  },
+  {
+    "nombre": "KRGV-TV 5.2 (720p) [Geo-blocked]",
+    "categoria": "Entertainment",
+    "logo": "https://i.imgur.com/kTh2jgF.png",
+    "tvg-id": "KRGVTV52.us@HD",
+    "url": "https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3u8"
+  },
+  {
+    "nombre": "Los archivos del FBI",
+    "categoria": "Series",
+    "logo": "https://i.imgur.com/eDCdJO2.png",
+    "tvg-id": "LosarchivosdelFBI.us@Spain",
+    "url": "https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8"
+  },
+  {
+    "nombre": "MacGyver LatAm",
+    "categoria": "Classic",
+    "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png",
+    "tvg-id": "MacGyver.us@LatAm",
+    "url": "https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8"
+  },
+  {
+    "nombre": "Mega TV (United States) WSBS-TV (1080p)",
+    "categoria": "General",
+    "logo": "https://i.imgur.com/MiPdjSX.png",
+    "tvg-id": "MegaTV.us@WSBSTV",
+    "url": "https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8"
+  },
+  {
+    "nombre": "Ministerio La Voz De Un Remanente TV",
+    "categoria": "Religious",
+    "logo": "https://new.opencaster.com/uploads/logos/logo_188_1754869413.png",
+    "tvg-id": "MinisterioLaVozDeUnRemanenteTV.us@SD",
+    "url": "https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8"
+  },
+  {
+    "nombre": "MTV Catfish LatAm (720p)",
+    "categoria": "Entertainment",
+    "logo": "https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png",
+    "tvg-id": "MTVCatfish.us@LatAm",
+    "url": "https://jmp2.uk/plu-625461ef01f27a0007976ad1.m3u8"
+  },
+  {
+    "nombre": "MTV Drag LatAm",
+    "categoria": "Entertainment",
+    "logo": "https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png",
+    "tvg-id": "MTVDrag.us@LatAm",
+    "url": "https://jmp2.uk/plu-64510d3ad3fdde00080951f2.m3u8"
+  },
+  {
+    "nombre": "MTV Teen Mom (720p)",
+    "categoria": "Series",
+    "logo": "https://images.pluto.tv/channels/620fd9f4afb9a80007a9c6d5/colorLogoPNG.png",
+    "tvg-id": "MTVTeenMom.us@LatAm",
+    "url": "https://jmp2.uk/plu-620fd9f4afb9a80007a9c6d5.m3u8"
+  },
+  {
+    "nombre": "News of the World Spanish (1080p)",
+    "categoria": "News",
+    "logo": "https://i.imgur.com/MfyRQCs.png",
+    "tvg-id": "NewsoftheWorld.us@Spanish",
+    "url": "https://live.nowtelly.com/now_spanish/live/playlist.m3u8"
+  },
+  {
+    "nombre": "Newsmax Spanish (1080p)",
+    "categoria": "News",
+    "logo": "https://i.imgur.com/mrXMW7H.png",
+    "tvg-id": "NewsmaxSpanish.us@SD",
+    "url": "https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8"
+  },
+  {
+    "nombre": "Nickelodeon Teen LatAm (720p)",
+    "categoria": "Kids",
+    "logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png",
+    "tvg-id": "NickelodeonTeen.us@LatAm",
+    "url": "https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8"
+  },
+  {
+    "nombre": "NowMedia Television Spanish (1080p)",
+    "categoria": "Lifestyle;News",
+    "logo": "https://i.imgur.com/8m8gy0n.png",
+    "tvg-id": "NowMediaTelevision.us@Spanish",
+    "url": "https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Anime LatAm",
+    "categoria": "Animation",
+    "logo": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png",
+    "tvg-id": "PlutoTVAnime.us@LatAm",
+    "url": "https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Cine Crimen",
+    "categoria": "Movies",
+    "logo": "https://images.pluto.tv/channels/624af40c004f8000079b784d/colorLogoPNG.png",
+    "tvg-id": "PlutoTVCineCrimen.us@LatAm",
+    "url": "https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Cine Familia LatAm",
+    "categoria": "Movies",
+    "logo": "https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png",
+    "tvg-id": "PlutoTVCineFamilia.us@LatAm",
+    "url": "https://jmp2.uk/plu-5dd6ddb30a1d8a000908ed4c.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Cine Suspenso",
+    "categoria": "Movies",
+    "logo": "https://images.pluto.tv/channels/5ddc4e8bcbb9010009b4e84f/colorLogoPNG.png",
+    "tvg-id": "PlutoTVCineSuspenso.us@LatAm",
+    "url": "https://jmp2.uk/plu-5ddc4e8bcbb9010009b4e84f.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Deportes",
+    "categoria": "Sports",
+    "logo": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png",
+    "tvg-id": "PlutoTVDeportes.us@LatAm",
+    "url": "https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8"
+  },
+  {
+    "nombre": "Pluto TV E-Sports",
+    "categoria": "Sports",
+    "logo": "https://images.pluto.tv/channels/5ff3934600d4c7000733ff49/colorLogoPNG.png",
+    "tvg-id": "PlutoTVESports.us@LatAm",
+    "url": "https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Historia (United States) LatAm",
+    "categoria": "Undefined",
+    "logo": "https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png",
+    "tvg-id": "PlutoTVHistoria.us@LatAm",
+    "url": "https://jmp2.uk/plu-5de5758e1a30dc00094fcd6c.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Humor",
+    "categoria": "Undefined",
+    "logo": "https://images.pluto.tv/channels/5e8397936791b30007ebb5a7/colorLogoPNG.png",
+    "tvg-id": "PlutoTVHumor.us@LatAm",
+    "url": "https://jmp2.uk/plu-5e8397936791b30007ebb5a7.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Minuto Para Ganar",
+    "categoria": "Series",
+    "logo": "https://i.imgur.com/go5o1gB.png",
+    "tvg-id": "PlutoTVMinutoParaGanar.us@SD",
+    "url": "https://jmp2.uk/plu-5e46e64dc73db400094b5f0b.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Misterios Medicos",
+    "categoria": "Series",
+    "logo": "https://i.imgur.com/1WDFKF0.png",
+    "tvg-id": "PlutoTVMisteriosMedicos.us@SD",
+    "url": "https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Novelas de Venezuela",
+    "categoria": "Series",
+    "logo": "https://images.pluto.tv/channels/6474a86917f5e100089a0c1c/colorLogoPNG_1765471713312.png",
+    "tvg-id": "PlutoTVNovelasdeVenezuela.us@LatAm",
+    "url": "https://jmp2.uk/plu-6474a86917f5e100089a0c1c.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Nuestro Cine",
+    "categoria": "Movies",
+    "logo": "https://images.pluto.tv/channels/5defde6d6c07b50009cf0757/colorLogoPNG.png",
+    "tvg-id": "PlutoTVNuestroCine.us@LatAm",
+    "url": "https://jmp2.uk/plu-5defde6d6c07b50009cf0757.m3u8"
+  },
+  {
+    "nombre": "Pluto TV Series de Comedia",
+    "categoria": "Series",
+    "logo": "https://images.pluto.tv/channels/655f626d57fe4a00085c7c3e/colorLogoPNG.png",
+    "tvg-id": "PlutoTVSeriesdeComedia.us@LatAm",
+    "url": "https://jmp2.uk/plu-655f626d57fe4a00085c7c3e.m3u8"
+  },
+  {
+    "nombre": "Radio y Television Marti (720p)",
+    "categoria": "General",
+    "logo": "https://i.imgur.com/J2ZMa4g.png",
+    "tvg-id": "RadioyTelevisionMarti.us@SD",
+    "url": "https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8"
+  },
+  {
+    "nombre": "RAV Espanol (720p)",
+    "categoria": "Undefined",
+    "logo": "https://i.imgur.com/Kout3kA.png",
+    "tvg-id": "RAVEspanol.us@SD",
+    "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8"
+  },
+  {
+    "nombre": "Runtime Espanol (720p)",
+    "categoria": "Movies",
+    "logo": "https://i.imgur.com/OMQq19N.png",
+    "tvg-id": "RuntimeEspanol.us@SD",
+    "url": "https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8"
+  },
+  {
+    "nombre": "South Park: Coleccion Stan",
+    "categoria": "Animation;Comedy",
+    "logo": "https://images.pluto.tv/channels/65df72db18036500081a8292/colorLogoPNG.png",
+    "tvg-id": "SouthParkColeccionStan.us@LatAm",
+    "url": "https://jmp2.uk/plu-65df72db18036500081a8292.m3u8"
+  },
+  {
+    "nombre": "Telemundo Corpus Christi (720p)",
+    "categoria": "Entertainment",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/98/Telemundo_Corpus_Christi_logo.png",
+    "tvg-id": "TelemundoCorpusChristi.us@SD",
+    "url": "https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8"
+  },
+  {
+    "nombre": "Television Caribe (1080p)",
+    "categoria": "Entertainment;General",
+    "logo": "https://televisioncaribe.com/logo.png",
+    "tvg-id": "TelevisionCaribe.us@HD",
+    "url": "https://televisioncaribe.com/index.m3u8"
+  },
+  {
+    "nombre": "Teve Vida Network (480p) [Not 24/7]",
+    "categoria": "Religious",
+    "logo": "https://i.imgur.com/lCpf5P1.png",
+    "tvg-id": "TeveVidaNetwork.us@SD",
+    "url": "https://5bf8041cb3fed.streamlock.net/Tevevida/Tevevida/.m3u8"
+  },
+  {
+    "nombre": "The Pet Collective Spain (720p)",
+    "categoria": "Family",
+    "logo": "https://i.imgur.com/yH7n2dF.png",
+    "tvg-id": "ThePetCollective.us@Spain",
+    "url": "https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8"
+  },
+  {
+    "nombre": "The Walking Dead en Espanol (720p)",
+    "categoria": "Undefined",
+    "logo": "https://i.imgur.com/h17lAxc.png",
+    "tvg-id": "TheWalkingDeadenEspanol.us@SD",
+    "url": "https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8"
   }
 ]
