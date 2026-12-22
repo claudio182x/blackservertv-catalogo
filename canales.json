@@ -88,5 +88,166 @@
     "logo": "https://i.imgur.com/JBEM8lP.png",
     "tvg-id": "",
     "url": "https://hls.botflix.tv/radioo/index.m3u8"
+  },
+  {
+    "nombre": "Acustik TV (720p)",
+    "categoria": "News",
+    "logo": "https://i.imgur.com/dhiNIng.png",
+    "tvg-id": "AcustikTV.mx@SD",
+    "url": "https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8"
+  },
+  {
+    "nombre": "AMX Noticias (720p) [Not 24/7]",
+    "categoria": "News",
+    "logo": "https://i.imgur.com/snIU1UA.jpg",
+    "tvg-id": "AMXNoticias.mx@SD",
+    "url": "https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8"
+  },
+  {
+    "nombre": "Alcance TV (Mexico) (720p)",
+    "categoria": "Religious",
+    "logo": "https://i.imgur.com/5nYjRlb.png",
+    "tvg-id": "AlcanceTV.mx@SD",
+    "url": "https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8"
+  },
+  {
+    "nombre": "Azteca Internacional (1080p)",
+    "categoria": "Entertainment",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png",
+    "tvg-id": "AztecaInternacional.mx@SD",
+    "url": "https://azt-mun.otteravision.com/azt/mun/mun.m3u8"
+  },
+  {
+    "nombre": "Azteca Uno +1 (720p)",
+    "categoria": "General",
+    "logo": "https://i.imgur.com/rRxgBtI.png",
+    "tvg-id": "AztecaUno.mx@Plus1",
+    "url": "https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8"
+  },
+  {
+    "nombre": "BAMOS TV (1080p) [Not 24/7]",
+    "categoria": "Religious",
+    "logo": "https://i.imgur.com/ntK4D64.png",
+    "tvg-id": "BAMOSTV.mx@SD",
+    "url": "https://video2.getstreamhosting.com:19360/8092/8092.m3u8"
+  },
+  {
+    "nombre": "Canal 33 Tijuana (720p)",
+    "categoria": "General;News",
+    "logo": "https://iili.io/JCt1Nbn.png",
+    "tvg-id": "Canal33Tijuana.mx@SD",
+    "url": "https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist.m3u8"
+  },
+  {
+    "nombre": "Canal Once (1080p)",
+    "categoria": "Undefined",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png",
+    "tvg-id": "CanalOnce.mx@HD",
+    "url": "https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8"
+  },
+  {
+    "nombre": "Conecta TV (720p)",
+    "categoria": "Music",
+    "logo": "https://i.imgur.com/qEk0QGa.png",
+    "tvg-id": "ConectaTV.mx@SD",
+    "url": "https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8"
+  },
+  {
+    "nombre": "Imagen TV (1080p)",
+    "categoria": "General",
+    "logo": "https://i.imgur.com/lKrRvtS.png",
+    "tvg-id": "ImagenTV.mx@SD",
+    "url": "https://igd-it-runtime.otteravision.com/igd/it/it.m3u8"
+  },
+  {
+    "nombre": "ITV Deportes (720p)",
+    "categoria": "Entertainment;Sports",
+    "logo": "https://iili.io/J1kV1Bn.png",
+    "tvg-id": "ITVDeportes.mx@SD",
+    "url": "https://thm-it-roku.otteravision.com/thm/it/it.m3u8"
+  },
+  {
+    "nombre": "Jalisco TV (720p)",
+    "categoria": "Culture;Education",
+    "logo": "https://i.imgur.com/N4meE8I.png",
+    "tvg-id": "JaliscoTV.mx@SD",
+    "url": "https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8"
+  },
+  {
+    "nombre": "Lobo TV (720p)",
+    "categoria": "Music",
+    "logo": "https://i.imgur.com/3fA50RJ.png",
+    "tvg-id": "LoboTV.mx@SD",
+    "url": "https://5ca3e84a76d30.streamlock.net/tvlobo/videotvlobo/playlist.m3u8"
+  },
+  {
+    "nombre": "Monte Maria (1080p)",
+    "categoria": "Religious",
+    "logo": "https://i.imgur.com/0rMHbbM.png",
+    "tvg-id": "MonteMaria.mx@SD",
+    "url": "https://5ca9af4645e15.streamlock.net/montemaria/videomontemaria/playlist.m3u8"
+  },
+  {
+    "nombre": "Multimedios Monterrey (720p) [Not 24/7]",
+    "categoria": "General",
+    "logo": "https://i.imgur.com/4IGzNdq.png",
+    "tvg-id": "MultimediosMonterrey.mx@SD",
+    "url": "https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8"
+  },
+  {
+    "nombre": "MVS TV [Geo-blocked]",
+    "categoria": "General",
+    "logo": "https://i.imgur.com/TcB37yV.png",
+    "tvg-id": "MVSTV.mx@SD",
+    "url": "https://dish.akamaized.net/Content/HLS_HLS_CLR/Live/channel(mvs)/variant.m3u8"
+  },
+  {
+    "nombre": "MyTime Movie Network (Mexico) (720p)",
+    "categoria": "Movies",
+    "logo": "https://i.imgur.com/pw4NZK1.png",
+    "tvg-id": "MyTimeMovieNetwork.mx@SD",
+    "url": "https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8"
+  },
+  {
+    "nombre": "Popcorn Central (1080p)",
+    "categoria": "Movies",
+    "logo": "https://i.imgur.com/ULGVjyC.png",
+    "tvg-id": "PopcornCentral.mx@SD",
+    "url": "https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8"
+  },
+  {
+    "nombre": "Telemax (Mexico) XEWH-TDT (1080p)",
+    "categoria": "Undefined",
+    "logo": "https://i.imgur.com/klhTyDU.png",
+    "tvg-id": "Telemax.mx@XEWHTDT",
+    "url": "https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8"
+  },
+  {
+    "nombre": "Teleritmo (720p) [Not 24/7]",
+    "categoria": "Undefined",
+    "logo": "https://i.imgur.com/9s380Bz.png",
+    "tvg-id": "Teleritmo.mx@SD",
+    "url": "https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8"
+  },
+  {
+    "nombre": "TRC TV (720p)",
+    "categoria": "Undefined",
+    "logo": "https://i.imgur.com/W4xwCdl.png",
+    "tvg-id": "TRCTV.mx@SD",
+    "url": "https://5fe2654d6127d.streamlock.net/trc/videotrc/playlist.m3u8"
+  },
+  {
+    "nombre": "TV Lobo (720p)",
+    "categoria": "Undefined",
+    "logo": "https://i.imgur.com/q9p1Spj.png",
+    "tvg-id": "TVLobo.mx@SD",
+    "url": "https://5ca9af4645e15.streamlock.net/lobodurango/videolobodurango/playlist.m3u8"
+  },
+  {
+    "nombre": "TV Mar Los Cabos (1080p)",
+    "categoria": "General",
+    "logo": "https://i.imgur.com/z9iVlMn.png",
+    "tvg-id": "TVMarLosCabos.mx@SD",
+    "url": "https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8"
   }
 ]
