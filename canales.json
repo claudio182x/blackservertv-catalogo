@@ -249,5 +249,19 @@
     "logo": "https://i.imgur.com/z9iVlMn.png",
     "tvg-id": "TVMarLosCabos.mx@SD",
     "url": "https://5fc584f3f19c9.streamlock.net/tvmarloscabos/smil:tvmarloscabos.smil/playlist.m3u8"
+  },
+  {
+    "nombre": "History (Mexico) (720p)",
+    "categoria": "Documentary",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+    "tvg-id": "History.mx@SD",
+    "url": "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8"
+  },
+  {
+    "nombre": "Sony Channel (Mexico) (720p)",
+    "categoria": "Entertainment",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+    "tvg-id": "SonyChannel.mx@SD",
+    "url": "https://streaming.onnethn.com/SONY_HD/index.m3u8"
   }
 ]
